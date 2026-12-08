@@ -26,5 +26,5 @@ This table shows the results of the analysis.
 
 These images show the supporting calculations: 
 
-![page 1]({{"/assets/images/pdf.jpg" | relative_url }}){: .inline-image-l}
-![page 2]({{"/assets/images/pdf.jpg" | relative_url }}){: .inline-image-l}
+![page 1]({{"/assets/images/1.jpg" | relative_url }}){: .inline-image-l}
+![page 1]({{"/assets/images/2.jpg" | relative_url }}){: .inline-image-l}
