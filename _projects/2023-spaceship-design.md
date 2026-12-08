@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
-technologies: [SolidWorks, Machining]
+title: Automobile Air Conditioning Refrigerant Analysis
+description: Calculating effects and requirements when changing automobile air conditioning refrigerant from R134a to R1234yf
+technologies: 
 image: /assets/images/spaceship-design.jpg
 ---
 
