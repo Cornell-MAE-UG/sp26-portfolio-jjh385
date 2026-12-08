@@ -6,6 +6,8 @@ technologies: Thermodynamic Calculations
 image: /assets/images/spaceship-design.jpg
 ---
 This table shows the results of the analysis.
+
+
 | Quantity | R-134a | R-1234yf | Change |
 |:---|---:|---:|---:|
 | Evaporator pressure (bar abs) | 3.626 | 3.731 | +2.9 % |
@@ -20,5 +22,6 @@ This table shows the results of the analysis.
 | Condenser heat rejection, Q̇<sub>c</sub> (kW) | 8.29 | 8.48 | +2.3 % |
 | Compressor inlet volume flow, V̇₁ (m³/h) | 10.19 | 11.68 | **+14.6 %** |
 | Required displacement ratio, V<sub>d,yf</sub>/V<sub>d,134a</sub> | 1.000 | 1.146 | +14.6 % |
+
 
 These images show the supporting calculations: 
