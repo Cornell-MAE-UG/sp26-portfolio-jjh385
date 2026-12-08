@@ -3,7 +3,7 @@ layout: project
 title: Automobile Air Conditioning Refrigerant Analysis
 description: Calculating effects and requirements when changing automobile air conditioning refrigerant from R134a to R1234yf
 technologies: Thermodynamic Calculations
-image: /assets/images/spaceship-design.jpg
+image: 
 ---
 This table shows the results of the analysis.
 
